@@ -98,3 +98,7 @@ This uses the C# compiler that is part of Windows, so there is nothing to downlo
 ## Credits
 
 The idea comes from a demo of a cat that plays the mouse pointer on a Mac. The pets, toys, scenes and code here were made from scratch.
+
+## Licence
+
+[MIT](LICENSE). You may use, change and share Pet Cursor, as long as the copyright notice and the licence text stay with it.
